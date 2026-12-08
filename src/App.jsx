@@ -1,5 +1,4 @@
-
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import Navbar from "./components/Navbar";
 import SearchBar from "./components/SearchBar";
@@ -21,6 +20,8 @@ function App() {
   const [city, setCity] = useState(() => {
     return localStorage.getItem("skycast-city") || "Ahmedabad";
   });
+
+  const initialCity = useRef(city);
 
   const [unit, setUnit] = useState(() => {
     const savedUnit = localStorage.getItem("skycast-unit");
@@ -114,7 +115,11 @@ function App() {
 
   // Load the previously selected city on startup
   useEffect(() => {
-    loadWeather(city);
+    const timer = setTimeout(() => {
+      loadWeather(initialCity.current);
+    }, 0);
+
+    return () => clearTimeout(timer);
   }, []);
 
   return (
