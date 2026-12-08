@@ -2,7 +2,7 @@
 
 SkyCast is a responsive weather dashboard built with React that provides real-time weather information and forecasts for cities around the world.
 
-**Live Demo:** https://skycast-one-puce.vercel.app/
+**Live Demo:** [Visit SkyCast](https://skycast-one-puce.vercel.app/)
 
 
 ## Features
@@ -108,7 +108,7 @@ SkyCast/
 
 ## Author
 
-**Muskan Gupta**
+**Muskan**
 
 GitHub: https://github.com/guptamuskan21
 
