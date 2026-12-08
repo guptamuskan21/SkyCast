@@ -1,16 +1,117 @@
-# React + Vite
+# SkyCast — Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SkyCast is a responsive weather dashboard built with React that provides real-time weather information and forecasts for cities around the world.
 
-Currently, two official plugins are available:
+**Live Demo:** https://skycast-one-puce.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Live Weather:** View current temperature, weather conditions, and daily high/low temperatures.
+- **City Search:** Search for weather information by city name.
+- **Current Location:** Get weather information using your device's location.
+- **3-Hour Forecast:** View upcoming weather conditions at 3-hour intervals.
+- **5-Day Forecast:** View forecast summaries for the next five days.
+- **Temperature Conversion:** Switch between Celsius and Fahrenheit.
+- **Persistent Preferences:** Remembers your selected city and temperature unit using local storage.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens.
+- **Error Handling:** Displays loading indicators and helpful error messages.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Build Tool:** Vite
+- **Weather API:** OpenWeatherMap API
+- **Icons:** Lucide React
+- **Deployment:** Vercel
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/guptamuskan21/SkyCast.git
+cd SkyCast
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure the API key
+
+Create a `.env` file in the project root directory:
+
+```env
+VITE_OPENWEATHER_API_KEY=your_openweathermap_api_key
+```
+
+Get an API key from [OpenWeatherMap](https://openweathermap.org/api).
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+## API Information
+
+SkyCast uses the OpenWeatherMap API to retrieve:
+
+- Current weather data
+- 5-day forecast data
+
+The forecast API provides data at 3-hour intervals.
+
+## Project Structure
+
+```text
+SkyCast/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── CurrentWeather.jsx
+│   │   ├── WeatherDetails.jsx
+│   │   ├── HourlyForecast.jsx
+│   │   └── WeeklyForecast.jsx
+│   ├── services/
+│   │   └── weatherApi.js
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── .env.example
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+## Environment Variables
+
+| Variable | Description |
+|---|---|
+| `VITE_OPENWEATHER_API_KEY` | OpenWeatherMap API key |
+
+**Important:** Never commit your actual `.env` file or API key to GitHub. Vite variables prefixed with `VITE_` are exposed to the browser, so this key is not a server-side secret.
+
+## Author
+
+**Muskan Gupta**
+
+GitHub: https://github.com/guptamuskan21
+
+---
+
+Built as a React.js portfolio project.
