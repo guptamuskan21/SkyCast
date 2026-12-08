@@ -1,6 +1,6 @@
 # SkyCast — Weather Dashboard
 
-SkyCast is a responsive weather dashboard built with React that provides real-time weather information and forecasts for cities around the world.
+SkyCast is a responsive weather dashboard built with React.js and the OpenWeatherMap API. It allows users to search for cities, view current weather conditions, access location-based weather information, and explore upcoming forecasts through a clean, responsive interface.
 
 **Live Demo:** [Visit SkyCast](https://skycast-one-puce.vercel.app/)
 
